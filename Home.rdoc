@@ -1,0 +1,12 @@
+* * * * * * * * Welcome to the RK Jenkins wiki!# 
+
+
+# Declarative Pipeline:
+1. Enable pipeline use without knowing much Groovy.
+2. Check the pipeline code on the compilation phase.
+3. Gives Jenkins orgenized structure.
+4. Limiting with objects that are not serializable. For this case it complexity should be taken out into shared libraries.
+
+
+
+
